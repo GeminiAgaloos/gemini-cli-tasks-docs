@@ -1,0 +1,20 @@
+title: Gemini CLI, Antigravity CLI & Gemini Tasks Playbook
+description: Zero-PII interlinked reference for Google's 3-CLI ecosystem (gemini, agy, gemini-api), Gemini Tasks (Web & macOS), and macOS Apple Silicon setup.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - GEMINI.md
+  - llms.txt
+  - llms-full.txt
+  - .agents
+  - "*.bak"
+  - "*.tmp"
+  - "*.log"
